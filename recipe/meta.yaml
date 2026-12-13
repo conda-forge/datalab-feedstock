@@ -1,5 +1,5 @@
 {% set name = "DataLab" %}
-{% set version = "1.4.2" %}
+{% set version = "1.4.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/datalab_platform/datalab_platform-{{ version }}.tar.gz
-  sha256: 25ab064a95cf05d9df6d092456149e933b5f95f6b8edf95942fa5146d01d8d49
+  sha256: 4348245b56ce6cf52b0a38c6d0a9cfef6bc15a1676b318844caa07a51458e6f4
 
 build:
   noarch: python
